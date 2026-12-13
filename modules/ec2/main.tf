@@ -1,5 +1,6 @@
 resource "aws_security_group" "web_sg" {
   name = "${var.instance_name}-sg"
+  vpc_id      = var.vpc_id
   ingress {
     from_port   = 22
     to_port     = 22
@@ -32,3 +33,4 @@ resource "aws_instance" "my_ec2" {
     Name = var.instance_name
   }
 }
+
