@@ -1,7 +1,6 @@
 provider "aws" {
   region = ap-southeast-2"
 }
-
 module "dev_server" {
   source = "./modules/ec2"
 
@@ -9,7 +8,6 @@ module "dev_server" {
   instance_type = "t3.micro"
   instance_name = "Dev-Server"
 }
-
 module "test_server" {
   source = "./modules/ec2"
 

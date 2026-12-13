@@ -1,29 +1,6 @@
-
-# Terraform files
-.terraform/
+terraform/
 *.tfstate
 *.tfstate.*
-*.tfvars
-*.tfvars.json
+*.tfplan
 crash.log
-crash.*.log
-
-# Terraform lock file (keep this file tracked)
-# Do not ignore .terraform.lock.hcl
-
-# Sensitive files
-*.pem
-*.key
-
-# SSH keys
-id_rsa
-id_rsa.pub
-
-# OS files
-.DS_Store
-Thumbs.db
-
-# Editor files
-.vscode/
-*.swp
 
